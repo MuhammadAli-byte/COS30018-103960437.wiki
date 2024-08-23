@@ -2,9 +2,9 @@
 
 ### Links to weekly reports & their respective files/documentation: <br>
 
-**[Task 1 ](https://github.com/MuhammadAli-byte/COS30018-103960437/blob/main/Task%201/Task%201_103960437.pdf)**
-
-_Author: Muhammad Ali, ID: 103960437._
+**[Task 1 ](https://github.com/MuhammadAli-byte/COS30018-103960437/blob/main/Task%201/Task%201_103960437.pdf)**<br>
+**[Task 2 ](https://github.com/MuhammadAli-byte/COS30018-103960437/blob/main/Task%202/Task2_103960437.pdf)**<br>
+<br>_Author: Muhammad Ali, ID: 103960437._
 
 
 
